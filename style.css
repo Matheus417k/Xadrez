@@ -1,0 +1,65 @@
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  text-align: center;
+  background: radial-gradient(circle at center, #1e1e1e 30%, #000 100%);
+  color: #fff;
+  margin: 0;
+  padding: 20px;
+}
+
+h1 { color: #ffcc00; }
+
+#game-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 25px;
+  margin-top: 20px;
+}
+
+#board {
+  width: 480px;
+  height: 480px;
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  border: 4px solid #333;
+  box-shadow: 0 0 25px rgba(255,255,255,0.2);
+}
+
+.square {
+  width: 60px;
+  height: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  font-size: 38px;
+  user-select: none;
+}
+
+.dark { background-color: #769656; }
+.light { background-color: #eeeed2; }
+
+.square.selected { outline: 3px solid yellow; }
+
+#captured {
+  background: #111;
+  padding: 15px;
+  border-radius: 10px;
+  width: 200px;
+  box-shadow: 0 0 15px rgba(255,255,255,0.1);
+}
+
+.capture-section { margin-bottom: 20px; }
+
+.captured-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  min-height: 50px;
+  gap: 4px;
+  font-size: 28px;
+}
+
+#turn { font-size: 18px; margin-top: 10px; }
+#status { font-size: 20px; font-weight: bold; color: #ff6666; }

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Xadrez Offline - IA 800 Elo</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>♟️ Xadrez Offline - IA 800 Elo</h1>
+
+<div id="game-container">
+  <div id="board"></div>
+
+  <div id="captured">
+    <h2>Peças Capturadas</h2>
+    <div class="capture-section">
+      <h3>Você (Brancas)</h3>
+      <div id="captured-by-player" class="captured-list"></div>
+      <p>Pontuação: <span id="player-score">0</span></p>
+    </div>
+
+    <div class="capture-section">
+      <h3>Computador (Pretas)</h3>
+      <div id="captured-by-ai" class="captured-list"></div>
+      <p>Pontuação: <span id="ai-score">0</span></p>
+    </div>
+  </div>
+</div>
+
+<p id="turn">Sua vez (Brancas)</p>
+<p id="status"></p>
+
+<script src="script.js"></script>
+</body>
+</html>
